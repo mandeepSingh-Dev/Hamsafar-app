@@ -83,7 +83,7 @@ class MainActivity : ComponentActivity() {
                 SharedTransitionLayout {
                     val sharedScope = this
 
-                    val backstack = rememberNavBackStack(AppScreens.HomeBottomContainerScreen)
+                    val backstack = rememberNavBackStack(AppScreens.SplashScreen)
                     val snackBarHostState = remember { SnackbarHostState() }
 
                     var isGuestMode by rememberSaveable { mutableStateOf(false) }

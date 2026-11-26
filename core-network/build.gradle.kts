@@ -19,8 +19,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "BASE_URL", "\"$baseUrl\"")
         buildConfigField("String", "SOCKET_BASE_URL", "\"$socketBaseUrl\"")
-
-//        consumerProguardFiles("core-network/proguard-rules.pro")
+        consumerProguardFiles("src/main/keepRules/rules.keep")
     }
 
     compileOptions {

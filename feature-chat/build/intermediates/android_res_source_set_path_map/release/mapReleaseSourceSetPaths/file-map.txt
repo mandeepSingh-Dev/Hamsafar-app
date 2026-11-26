@@ -1,0 +1,9 @@
+com.app.feature_chat.feature-chat-pngs-0 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/build/generated/res/pngs/release
+com.app.feature_chat.feature-chat-updated_navigation_xml-1 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/build/generated/updated_navigation_xml/release
+com.app.feature_chat.feature-chat-mergeReleaseResources-2 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.app.feature_chat.feature-chat-mergeReleaseResources-3 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.app.feature_chat.feature-chat-release-4 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/build/intermediates/merged_res/release/mergeReleaseResources
+com.app.feature_chat.feature-chat-release-5 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/build/intermediates/packaged_res/release/packageReleaseResources
+com.app.feature_chat.feature-chat-main-6 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/src/main/res
+com.app.feature_chat.feature-chat-release-7 /Users/mandeepsingh/Downloads/Hmsfr/feature-chat/src/release/res
+gradleHome-0 /Users/mandeepsingh/.gradle

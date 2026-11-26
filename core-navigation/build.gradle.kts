@@ -15,6 +15,7 @@ android {
     defaultConfig {
         minSdk = 28
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles("src/main/keepRules/rules.keep")
     }
 
     buildTypes {

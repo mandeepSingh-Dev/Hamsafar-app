@@ -13,6 +13,19 @@ android {
         version = release(37)
     }
 
+    signingConfigs {
+//        getByName("debug") {
+//            storePassword = "12345678"
+//        }
+        create("dev-release") {
+            storeFile = file("/Users/mandeepsingh/Downloads/Hmsfr/app/src/main/hamsafar_dev_releaseKey_2.jks")
+            storePassword = "12345678"
+            keyAlias = "key0"
+            keyPassword = "12345678"
+        }
+    }
+
+
     defaultConfig {
         applicationId = "com.app.hmsfr"
         minSdk = 28
@@ -28,6 +41,24 @@ android {
             optimization {
                 enable = false
             }
+        }
+
+        create("dev-release") {
+            initWith(getByName("release"))
+
+            isShrinkResources = true
+            isMinifyEnabled = true
+
+
+            // Use the release variant from library modules
+            matchingFallbacks += listOf("release")
+
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "src/main/keepRules/rules.keep"
+            )
+
+            signingConfig = signingConfigs.getByName("dev-release")
         }
     }
     compileOptions {

@@ -1,0 +1,6 @@
+# Feature Home ProGuard / R8 Keep Rules
+-keep class com.app.feature_home.** { *; }
+-keepclassmembers class com.app.feature_home.** { *; }
+
+# Keep Compose UI composables and navigation destinations
+-keepattributes Signature, RuntimeVisibleAnnotations, RuntimeVisibleParameterAnnotations, AnnotationDefault, InnerClasses, EnclosingMethod

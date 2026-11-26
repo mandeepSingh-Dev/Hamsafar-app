@@ -20,6 +20,7 @@ android {
 
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles("src/main/keepRules/rules.keep")
     }
 
     buildTypes {

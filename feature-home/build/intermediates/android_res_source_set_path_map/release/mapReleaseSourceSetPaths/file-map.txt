@@ -1,0 +1,9 @@
+com.app.feature_home.feature-home-pngs-0 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/build/generated/res/pngs/release
+com.app.feature_home.feature-home-updated_navigation_xml-1 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/build/generated/updated_navigation_xml/release
+com.app.feature_home.feature-home-mergeReleaseResources-2 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.app.feature_home.feature-home-mergeReleaseResources-3 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.app.feature_home.feature-home-release-4 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/build/intermediates/merged_res/release/mergeReleaseResources
+com.app.feature_home.feature-home-release-5 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/build/intermediates/packaged_res/release/packageReleaseResources
+com.app.feature_home.feature-home-main-6 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/src/main/res
+com.app.feature_home.feature-home-release-7 /Users/mandeepsingh/Downloads/Hmsfr/feature-home/src/release/res
+gradleHome-0 /Users/mandeepsingh/.gradle
